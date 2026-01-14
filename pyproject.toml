@@ -1,0 +1,18 @@
+[project]
+name = "pptx-to-pdf-to-images-to-md-with-folder"
+version = "1.0.0"
+description = "Convert PPTX → PDF → images → Markdown (Windows PowerPoint COM)"
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["pptx", "pdf", "images", "markdown"]
+license = {text = "MIT"}
+
+authors = [{name = "Dileep", email = "dileephegde96@gmail.com"}]
+
+dependencies = [
+    "comtypes",
+    "pdf2image",
+]
+
+[project.scripts]
+pptx-to-md = "pptx_to_md.cli:main"
